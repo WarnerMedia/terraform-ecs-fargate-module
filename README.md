@@ -1,3 +1,8 @@
+**FYI** -> This version of the module is no longer actively supported. However it has been hard forked to:
+https://github.com/awlawl/terraform-ecs-fargate-module
+
+---
+
 <!-- BEGIN_TF_DOCS -->
 
 # Terraform ECS Fargate
